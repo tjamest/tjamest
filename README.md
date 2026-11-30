@@ -37,7 +37,7 @@ I have experience in software development, process automation, databases and Bus
 
 I have also developed academic projects involving Data Engineering, Databricks, ETL, data pipelines, data modeling and Machine Learning.
 
-Currently working as an IS Support Analyst at Randstad, assigned to Mercado Livre, with responsibilities related to IT asset management, databases, automation scripts and operational IT support.
+Currently working as an IS Support Analyst at Randstad, assigned to Mercado Livre, with responsibilities involving IT asset management, database maintenance, automation scripts and operational IT support.
 
 Interested in opportunities in Data Engineering, Analytics, Data Science and Software Development.
 
