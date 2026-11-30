@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="250" alt="Coding cat">
+  <img src="[https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif](https://usagif.com/wp-content/uploads/cat-typing-8.gif)" width="250" alt="Coding cat">
 </div>
 
 # Thiago Gioso Fernandes
