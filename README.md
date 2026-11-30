@@ -45,27 +45,38 @@ Interested in opportunities in Data Engineering, Analytics, Data Science and Sof
 
 ## 🛠️ Technologies & Tools
 
-### Programming Languages
+**Programming Languages**
+- Python
+- Java
+- C
+- C++
+- C#
+- JavaScript
 
-[![Skills](https://skillicons.dev/icons?i=python,java,c,cpp,cs,js)](https://skillicons.dev)
+**Data Engineering & Databases**
+- Databricks
+- ETL & Data Pipelines
+- Data Modeling
+- Microsoft SQL Server
+- MySQL
+- PostgreSQL
 
-### Data Engineering & Databases
+**Data Analytics & Machine Learning**
+- Power BI
+- MicroStrategy
+- Looker
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
-[![MySQL](https://skillicons.dev/icons?i=mysql)](https://skillicons.dev)
-[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://skillicons.dev)
-
-<br/>
-
-![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge&logo=databricks&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-### Data Analytics
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### Development Tools
-
-[![Skills](https://skillicons.dev/icons?i=git,github,docker,vscode)](https://skillicons.dev)
+**Development & Tools**
+- Git & GitHub
+- APIs
+- Docker
+- Jira
+- Visual Studio Code
 
 ---
 
