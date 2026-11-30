@@ -45,39 +45,43 @@ Interested in opportunities in Data Engineering, Analytics, Data Science and Sof
 
 ## 🛠️ Technologies & Tools
 
-<h3>Programming Languages</h3>
+### Programming Languages
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" />
+  <img src="https://cdn.simpleicons.org/python" height="40" />
+  <img src="https://cdn.simpleicons.org/java" height="40" />
+  <img src="https://cdn.simpleicons.org/c" height="40" />
+  <img src="https://cdn.simpleicons.org/cplusplus" height="40" />
+  <img src="https://cdn.simpleicons.org/csharp" height="40" />
+  <img src="https://cdn.simpleicons.org/javascript" height="40" />
 </p>
 
-<h3>Data Engineering & Databases</h3>
+### Data Engineering & Databases
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/databricks/databricks-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="45" />
+  <img src="https://cdn.simpleicons.org/databricks" height="40" />
+  <img src="https://cdn.simpleicons.org/docker" height="40" />
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver" height="40" />
+  <img src="https://cdn.simpleicons.org/mysql" height="40" />
+  <img src="https://cdn.simpleicons.org/postgresql" height="40" />
 </p>
 
-<h3>Data Analytics & Machine Learning</h3>
+### Data Analytics & Machine Learning
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" />
+  <img src="https://cdn.simpleicons.org/powerbi" height="40" />
+  <img src="https://cdn.simpleicons.org/microstrategy" height="40" />
+  <img src="https://cdn.simpleicons.org/looker" height="40" />
+  <img src="https://cdn.simpleicons.org/pandas" height="40" />
+  <img src="https://cdn.simpleicons.org/numpy" height="40" />
+  <img src="https://cdn.simpleicons.org/scikitlearn" height="40" />
+  <img src="https://cdn.simpleicons.org/matplotlib" height="40" />
 </p>
 
-<h3>Development & Tools</h3>
+### Development & Tools
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="45" />
+  <img src="https://cdn.simpleicons.org/git" height="40" />
+  <img src="https://cdn.simpleicons.org/github" height="40" />
+  <img src="https://cdn.simpleicons.org/docker" height="40" />
+  <img src="https://cdn.simpleicons.org/jira" height="40" />
+  <img src="https://cdn.simpleicons.org/visualstudiocode" height="40" />
 </p>
 
 ---
