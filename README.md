@@ -46,13 +46,24 @@ Interested in opportunities in Data Engineering, Analytics, Data Science and Sof
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=python,java,c,cpp,cs,js)](https://skillicons.dev)
+
+[![Skills](https://skillicons.dev/icons?i=python,java,c,cpp,cs,js)](https://skillicons.dev)
 
 ### Data Engineering & Databases
-[![My Skills](https://skillicons.dev/icons?i=databricks,mysql,postgres,mssql)](https://skillicons.dev)
+
+![Databricks](https://img.shields.io/badge/Databricks-Data%20Engineering-EF3E42?style=for-the-badge&logo=databricks&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+
+### Data Analytics & Machine Learning
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![MicroStrategy](https://img.shields.io/badge/MicroStrategy-Data%20Analytics-DC2929?style=for-the-badge)
 
 ### Development Tools
-[![My Skills](https://skillicons.dev/icons?i=git,github,docker,vscode)](https://skillicons.dev)
+
+[![Skills](https://skillicons.dev/icons?i=git,github,docker,vscode)](https://skillicons.dev)
 
 ---
 
