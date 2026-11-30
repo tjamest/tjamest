@@ -45,48 +45,38 @@ Interested in opportunities in Data Engineering, Analytics, Data Science and Sof
 
 ## 🛠️ Technologies & Tools
 
-### Programming Languages
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cplusplus/cplusplus-original.svg" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" width="42" height="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="42" height="42" />
-</p>
+**Programming Languages**
+- Python
+- Java
+- C
+- C++
+- C#
+- JavaScript
 
-### Data Engineering & Databases
-<p>
-  <img src="https://cdn.simpleicons.org/databricks" width="42" height="42" />
-  <img src="https://img.shields.io/badge/ETL-00A6D6?style=flat-square" height="28" />
-  <img src="https://img.shields.io/badge/Data_Pipelines-00A6D6?style=flat-square" height="28" />
-  <img src="https://img.shields.io/badge/Data_Modeling-00A6D6?style=flat-square" height="28" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/mysql" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/postgresql" width="42" height="42" />
-</p>
+**Data Engineering & Databases**
+- Databricks
+- ETL & Data Pipelines
+- Data Modeling
+- Microsoft SQL Server
+- MySQL
+- PostgreSQL
 
-### Data Analytics & Machine Learning
-<p>
-  <img src="https://cdn.simpleicons.org/powerbi" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/microstrategy" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/looker" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/pandas" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/numpy" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/scikitlearn" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/matplotlib" width="42" height="42" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" height="28" />
-</p>
+**Data Analytics & Machine Learning**
+- Power BI
+- MicroStrategy
+- Looker
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
 
-### Development & Tools
-<p>
-  <img src="https://cdn.simpleicons.org/git" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/github" width="42" height="42" />
-  <img src="https://img.shields.io/badge/APIs-00A6D6?style=flat-square" height="28" />
-  <img src="https://cdn.simpleicons.org/docker" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/jira" width="42" height="42" />
-  <img src="https://cdn.simpleicons.org/visualstudiocode" width="42" height="42" />
-</p>
+**Development & Tools**
+- Git & GitHub
+- APIs
+- Docker
+- Jira
+- Visual Studio Code
 
 ---
 
