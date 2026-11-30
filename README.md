@@ -45,38 +45,14 @@ Interested in opportunities in Data Engineering, Analytics, Data Science and Sof
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages**
-- Python
-- SQL
-- Java
-- JavaScript
-- C / C++
-- C#
+### Programming Languages
+[![My Skills](https://skillicons.dev/icons?i=python,java,c,cpp,cs,js)](https://skillicons.dev)
 
-**Data Engineering & Databases**
-- Databricks
-- ETL & Data Pipelines
-- Data Modeling
-- Microsoft SQL Server
-- PostgreSQL
-- MySQL
+### Data Engineering & Databases
+[![My Skills](https://skillicons.dev/icons?i=databricks,mysql,postgres,mssql)](https://skillicons.dev)
 
-**Data Analytics & Machine Learning**
-- Power BI
-- MicroStrategy
-- Looker
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-
-**Development & Tools**
-- Git & GitHub
-- APIs
-- Docker
-- Jira
-- Automation
+### Development Tools
+[![My Skills](https://skillicons.dev/icons?i=git,github,docker,vscode)](https://skillicons.dev)
 
 ---
 
